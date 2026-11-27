@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主题色（照原版 One Diary） -->
+    <color name="teal_primary">#3BB4C1</color>
+    <color name="teal_dark">#069EAF</color>
+
+    <!-- 原版正文文字色（colorText #363847 / colorTextDark #1E1F27） -->
+    <color name="text_dark">#363847</color>
+    <color name="text_darker">#1E1F27</color>
+
+    <!-- 背景（原版 colorBg #F8F8F8） -->
+    <color name="bg_light">#F8F8F8</color>
+    <color name="bg_gray">#EEEEEE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="text_gray">#757575</color>
+    <!-- 分隔线（原版 colorDivider #eeeeee，浅灰，在浅色背景可见） -->
+    <color name="divider">#EEEEEE</color>
+</resources>

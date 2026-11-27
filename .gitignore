@@ -1,0 +1,21 @@
+# Gradle / Kotlin 构建缓存
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# 本地 SDK 路径（每台机器不同）
+local.properties
+
+# 工程根目录的调试截图（保留 app/src 下的 png 资源）
+/*.png
+/*.idsig
+
+# 中间产物
+*.tmp
+gradle-wrapper.properties.tmp
+aligned.apk
+
+# 旧版 APK，只保留根目录最新签名包 一本日记_vX.X.X.apk
+/一本日记.apk
+app/build/outputs/apk/

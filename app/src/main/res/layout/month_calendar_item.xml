@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 星期表头 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="6dp">
+
+        <TextView style="@style/WeekDay" android:text="一" />
+        <TextView style="@style/WeekDay" android:text="二" />
+        <TextView style="@style/WeekDay" android:text="三" />
+        <TextView style="@style/WeekDay" android:text="四" />
+        <TextView style="@style/WeekDay" android:text="五" />
+        <TextView style="@style/WeekDay" android:text="六" />
+        <TextView style="@style/WeekDay" android:text="日" />
+    </LinearLayout>
+
+    <!-- 日期网格 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_month_grid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:nestedScrollingEnabled="false"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp" />
+</LinearLayout>
